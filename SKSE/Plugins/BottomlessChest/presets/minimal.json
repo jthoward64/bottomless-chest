@@ -1,0 +1,80 @@
+{
+  "id": "minimal",
+  "name": "Minimal",
+  "description": "Five big storages: equipment, consumables, materials, books and everything else.",
+  "nodes": [
+    {
+      "name": "Equipment",
+      "storage": true,
+      "match": {
+        "formType": [
+          "Weapon",
+          "Armor",
+          "Ammo",
+          "Light"
+        ]
+      }
+    },
+    {
+      "name": "Consumables",
+      "storage": true,
+      "quickStore": true,
+      "match": {
+        "formType": [
+          "Potion",
+          "Ingredient",
+          "Scroll"
+        ]
+      }
+    },
+    {
+      "name": "Materials",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "items": [
+        "HearthFires.esm|0x00300E",
+        "HearthFires.esm|0x00300F",
+        "HearthFires.esm|0x003011",
+        "HearthFires.esm|0x003012",
+        "HearthFires.esm|0x003035",
+        "HearthFires.esm|0x00303F",
+        "HearthFires.esm|0x003043",
+        "HearthFires.esm|0x00306C",
+        "HearthFires.esm|0x005A68",
+        "HearthFires.esm|0x005A69"
+      ],
+      "match": {
+        "anyOf": [
+          {
+            "formType": "SoulGem"
+          },
+          {
+            "formType": "MiscItem",
+            "keywords": {
+              "anyOf": [
+                "VendorItemOreIngot",
+                "VendorItemAnimalHide",
+                "VendorItemAnimalPart",
+                "VendorItemGem",
+                "VendorItemFireword"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Books and notes",
+      "storage": true,
+      "match": {
+        "formType": "Book"
+      }
+    },
+    {
+      "name": "Everything else",
+      "storage": true,
+      "match": {}
+    }
+  ]
+}

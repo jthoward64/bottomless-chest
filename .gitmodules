@@ -1,0 +1,4 @@
+[submodule "native/external/CommonLibSSE-NG"]
+	path = native/external/CommonLibSSE-NG
+	url = https://github.com/alandtse/CommonLibSSE-NG.git
+	branch = ng

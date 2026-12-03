@@ -1,0 +1,45 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "tests",
+      "displayName": "Host build of the native tests, with dependencies from vcpkg",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/../../build/tests",
+      "environment": {
+        "BOTTOMLESS_TOOLCHAINS": "$penv{HOME}/Projects/.toolchains"
+      },
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_TOOLCHAIN_FILE": "$env{BOTTOMLESS_TOOLCHAINS}/vcpkg/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_MANIFEST_DIR": "${sourceDir}/..",
+        "VCPKG_MANIFEST_FEATURES": "tests",
+        "VCPKG_TARGET_TRIPLET": "x64-linux",
+        "VCPKG_HOST_TRIPLET": "x64-linux"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "tests",
+      "configurePreset": "tests"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "tests",
+      "configurePreset": "tests",
+      "output": { "outputOnFailure": true }
+    }
+  ],
+  "workflowPresets": [
+    {
+      "name": "tests",
+      "steps": [
+        { "type": "configure", "name": "tests" },
+        { "type": "build", "name": "tests" },
+        { "type": "test", "name": "tests" }
+      ]
+    }
+  ]
+}

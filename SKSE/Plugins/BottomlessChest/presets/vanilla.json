@@ -1,0 +1,552 @@
+{
+  "id": "vanilla",
+  "name": "Vanilla",
+  "description": "Sorted by the game's own keywords. Works with any load order.",
+  "nodes": [
+    {
+      "name": "Weapons",
+      "storage": true,
+      "match": {
+        "formType": "Weapon"
+      },
+      "children": [
+        {
+          "name": "One-handed",
+          "match": {
+            "weaponType": [
+              "Sword",
+              "Dagger",
+              "WarAxe",
+              "Mace"
+            ]
+          }
+        },
+        {
+          "name": "Two-handed",
+          "match": {
+            "weaponType": [
+              "Greatsword",
+              "Battleaxe"
+            ]
+          }
+        },
+        {
+          "name": "Bows and crossbows",
+          "match": {
+            "weaponType": [
+              "Bow",
+              "Crossbow"
+            ]
+          }
+        },
+        {
+          "name": "Staves",
+          "match": {
+            "weaponType": "Staff"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ammo",
+      "storage": true,
+      "match": {
+        "formType": "Ammo"
+      }
+    },
+    {
+      "name": "Armor",
+      "storage": true,
+      "match": {
+        "formType": "Armor",
+        "armorType": [
+          "Light",
+          "Heavy"
+        ]
+      },
+      "children": [
+        {
+          "name": "Shields",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorShield"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Heavy armor",
+          "match": {
+            "armorType": "Heavy"
+          }
+        },
+        {
+          "name": "Light armor",
+          "match": {
+            "armorType": "Light"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "storage": true,
+      "match": {
+        "formType": "Armor",
+        "keywords": {
+          "anyOf": [
+            "ArmorJewelry",
+            "ClothingRing",
+            "ClothingNecklace",
+            "ClothingCirclet"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Clothing",
+      "storage": true,
+      "match": {
+        "formType": "Armor",
+        "armorType": "Clothing"
+      },
+      "children": [
+        {
+          "name": "Full outfits",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_CoversAll"
+                ]
+              },
+              {
+                "keywords": [
+                  "AND_ArmorTop",
+                  "AND_ArmorBottom"
+                ]
+              },
+              {
+                "slots": [
+                  32
+                ],
+                "keywords": {
+                  "noneOf": [
+                    "AND_ArmorTop",
+                    "AND_ArmorBottom"
+                  ]
+                }
+              },
+              {
+                "slots": [
+                  46,
+                  56
+                ],
+                "anyOf": [
+                  {
+                    "slots": [
+                      49,
+                      52,
+                      53,
+                      54
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Tops",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_ArmorTop"
+                ]
+              },
+              {
+                "slots": [
+                  46,
+                  56
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Bottoms",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_ArmorBottom"
+                ]
+              },
+              {
+                "slots": [
+                  49,
+                  52,
+                  53,
+                  54
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Shoes",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  37
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingFeet"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "Gloves",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  33
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingHands"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "Headwear",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  30,
+                  31,
+                  41,
+                  43
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingHead"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "Accessories",
+          "match": {}
+        }
+      ]
+    },
+    {
+      "name": "Potions",
+      "storage": true,
+      "quickStore": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": "Potion"
+      }
+    },
+    {
+      "name": "Poisons",
+      "storage": true,
+      "quickStore": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": "Poison"
+      }
+    },
+    {
+      "name": "Food and drink",
+      "id": "food",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": [
+          "Food",
+          "Drink"
+        ]
+      },
+      "children": [
+        {
+          "name": "Drinks (Gourmet)",
+          "id": "food/gourmet-drinks",
+          "requires": [
+            "Gourmet.esp"
+          ],
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "MAG_FoodTypeAle",
+                "MAG_FoodTypeWine"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Raw food (Gourmet)",
+          "id": "food/gourmet-raw",
+          "requires": [
+            "Gourmet.esp"
+          ],
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "MAG_FoodItemRaw"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Raw meat and fish",
+          "id": "food/raw",
+          "items": [
+            "Skyrim.esm|0x065C99",
+            "Skyrim.esm|0x065C9A",
+            "Skyrim.esm|0x065C9B",
+            "Skyrim.esm|0x065C9C",
+            "Skyrim.esm|0x065C9D",
+            "Skyrim.esm|0x065C9E",
+            "Skyrim.esm|0x065C9F",
+            "Skyrim.esm|0x0669A2",
+            "Skyrim.esm|0x0669A4",
+            "Skyrim.esm|0x0EBA03",
+            "Skyrim.esm|0x0EDB2E",
+            "Skyrim.esm|0x0F2011",
+            "Skyrim.esm|0x10211A",
+            "HearthFires.esm|0x003540",
+            "Dragonborn.esm|0x03BD14",
+            "Dragonborn.esm|0x03BD15",
+            "Dragonborn.esm|0x03D125"
+          ],
+          "match": {}
+        }
+      ]
+    },
+    {
+      "name": "Ingredients",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "Ingredient"
+      }
+    },
+    {
+      "name": "Camping gear",
+      "id": "campfire",
+      "storage": true,
+      "requires": [
+        "Campfire.esm"
+      ],
+      "items": [
+        "Campfire.esm|0x02564C",
+        "Campfire.esm|0x02E68E",
+        "Campfire.esm|0x02E68F",
+        "Campfire.esm|0x02EC4A"
+      ],
+      "match": {
+        "keywords": {
+          "anyOf": [
+            "isCampfireTentItem"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crafting materials",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "items": [
+        "HearthFires.esm|0x00300E",
+        "HearthFires.esm|0x00300F",
+        "HearthFires.esm|0x003011",
+        "HearthFires.esm|0x003012",
+        "HearthFires.esm|0x003035",
+        "HearthFires.esm|0x00303F",
+        "HearthFires.esm|0x003043",
+        "HearthFires.esm|0x00306C",
+        "HearthFires.esm|0x005A68",
+        "HearthFires.esm|0x005A69"
+      ],
+      "match": {
+        "formType": "MiscItem",
+        "keywords": {
+          "anyOf": [
+            "VendorItemOreIngot",
+            "VendorItemAnimalHide",
+            "VendorItemAnimalPart",
+            "VendorItemGem",
+            "VendorItemFireword"
+          ]
+        }
+      },
+      "children": [
+        {
+          "name": "Building materials",
+          "items": [
+            "HearthFires.esm|0x00300E",
+            "HearthFires.esm|0x00300F",
+            "HearthFires.esm|0x003011",
+            "HearthFires.esm|0x003012",
+            "HearthFires.esm|0x003035",
+            "HearthFires.esm|0x00303F",
+            "HearthFires.esm|0x003043",
+            "HearthFires.esm|0x00306C",
+            "HearthFires.esm|0x005A68",
+            "HearthFires.esm|0x005A69"
+          ],
+          "match": {}
+        },
+        {
+          "name": "Ores and ingots",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemOreIngot"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Hides and leather",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemAnimalHide"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Gems",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemGem"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Soul gems",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "SoulGem"
+      }
+    },
+    {
+      "name": "Books",
+      "storage": true,
+      "match": {
+        "formType": "Book"
+      },
+      "children": [
+        {
+          "name": "Spell tomes",
+          "match": {
+            "bookType": "SpellTome"
+          }
+        },
+        {
+          "name": "Skill books",
+          "match": {
+            "bookType": "SkillBook"
+          }
+        },
+        {
+          "name": "Recipes",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemRecipe"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Notes and letters",
+          "match": {
+            "bookType": "Note"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Scrolls",
+      "storage": true,
+      "match": {
+        "formType": "Scroll"
+      }
+    },
+    {
+      "name": "Keys",
+      "storage": true,
+      "match": {
+        "formType": "Key"
+      }
+    },
+    {
+      "name": "Miscellaneous",
+      "storage": true,
+      "match": {
+        "formType": [
+          "MiscItem",
+          "Light"
+        ]
+      },
+      "children": [
+        {
+          "name": "Tools",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemTool"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Clutter",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemClutter"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

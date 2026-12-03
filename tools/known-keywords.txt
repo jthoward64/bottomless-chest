@@ -1,0 +1,250 @@
+# SPDX-FileCopyrightText: 2026 Tag Howard <tag@jthoward.dev>
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# editor ID<TAB>where it exists: a master, or a mod folder/file holding its record or a KID rule assigning it
+AND_ArmorBottom	Advanced Nudity Detection/Advanced Nudity Detection.esp
+AND_ArmorTop	Advanced Nudity Detection/Advanced Nudity Detection.esp
+AND_CoversAll	Advanced Nudity Detection/Advanced Nudity Detection.esp
+ArmorDarkBrotherhood	Skyrim.esm
+ArmorJewelry	Skyrim.esm
+ArmorMaterialBearStormcloak	Update.esm
+ArmorMaterialBlades	Update.esm
+ArmorMaterialDaedric	Skyrim.esm
+ArmorMaterialDragonplate	Skyrim.esm
+ArmorMaterialDragonscale	Skyrim.esm
+ArmorMaterialDwarven	Skyrim.esm
+ArmorMaterialEbony	Skyrim.esm
+ArmorMaterialElven	Skyrim.esm
+ArmorMaterialElvenGilded	Skyrim.esm
+ArmorMaterialFalmer	Update.esm
+ArmorMaterialForsworn	Update.esm
+ArmorMaterialGlass	Skyrim.esm
+ArmorMaterialHide	Skyrim.esm
+ArmorMaterialImperialHeavy	Skyrim.esm
+ArmorMaterialImperialLight	Skyrim.esm
+ArmorMaterialImperialStudded	Skyrim.esm
+ArmorMaterialIron	Skyrim.esm
+ArmorMaterialIronBanded	Skyrim.esm
+ArmorMaterialLeather	Skyrim.esm
+ArmorMaterialMS02Forsworn	Update.esm
+ArmorMaterialOrcish	Skyrim.esm
+ArmorMaterialPenitus	Update.esm
+ArmorMaterialScaled	Skyrim.esm
+ArmorMaterialSteel	Skyrim.esm
+ArmorMaterialSteelPlate	Skyrim.esm
+ArmorMaterialStormcloak	Skyrim.esm
+ArmorMaterialStudded	Skyrim.esm
+ArmorMaterialThievesGuild	Update.esm
+ArmorMaterialThievesGuildLeader	Update.esm
+ArmorNightingale	Skyrim.esm
+ArmorShield	Skyrim.esm
+BoobiesArmorAbsHeavy	Primal Dragonslayer Armor/PrimalDragonslayerArmor.esp
+BoobiesArmorAbsLight	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_DD - Blood Oath Armor_KID.ini
+BoobiesArmorArmlets	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorArmletsHeavy	Azure Knight Armor/Azure Knight Armor.esp
+BoobiesArmorArmletsLight	Star Guardian/StarGuardian.esp
+BoobiesArmorBandolier	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorBelt	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorBeltHeavy	Vindicator Armor/VindictorArmor.esp
+BoobiesArmorBeltLight	Rover Armor/RoverArmor.esp
+BoobiesArmorBikiniHeavy	B.O.O.B.I.E.S - SLA Keywords/BOOBIES-SLA_KID.ini
+BoobiesArmorBikiniLight	B.O.O.B.I.E.S - SLA Keywords/BOOBIES-SLA_KID.ini
+BoobiesArmorBra	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorBraHeavy	Primal Dragonslayer Armor/PrimalDragonslayerArmor.esp
+BoobiesArmorBraLight	Ancient Bone Armor/AncientBoneArmor.esp
+BoobiesArmorChoker	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorChokerHeavy	Dracania Armor/DracaniaArmor.esp
+BoobiesArmorChokerLight	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Crimson Blood Armor_KID.ini
+BoobiesArmorCloak	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_LegacyoftheDragonborn_KID.ini
+BoobiesArmorCloakHeavy	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_Egil's Demon Hunter_KID.ini
+BoobiesArmorCloakLight	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_(SmolSaltLemon) Wine Duchess_KID.ini
+BoobiesArmorCuisse	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorCuisseHeavy	Azure Knight Armor/Azure Knight Armor.esp
+BoobiesArmorCuisseLight	Star Guardian/StarGuardian.esp
+BoobiesArmorDragonMask	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorEarrings	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorEarringsHeavy	B.O.O.B.I.E.S - SLA Keywords/BOOBIES-SLA_KID.ini
+BoobiesArmorEarringsLight	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Crimson Blood Armor_KID.ini
+BoobiesArmorEars	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorEyemask	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorEyemaskHeavy	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_[ELLE] Bio Spike_KID.ini
+BoobiesArmorEyemaskLight	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Crimson Blood Armor_KID.ini
+BoobiesArmorFacemask	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorFacemaskHeavy	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_ObiDruchiiArmor_KID.ini
+BoobiesArmorFacemaskLight	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Vigilant_KID.ini
+BoobiesArmorFullmask	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Vigilant_KID.ini
+BoobiesArmorFullmaskHeavy	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorFullmaskLight	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Vigilant_KID.ini
+BoobiesArmorGreaves	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorGreavesHeavy	Azure Knight Armor/Azure Knight Armor.esp
+BoobiesArmorGreavesLight	Ancient Bone Armor/AncientBoneArmor.esp
+BoobiesArmorHarnessHeavy	Royal Vanguard Armor/RoyalVanguardArmor.esp
+BoobiesArmorHat	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorHatLight	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Vigilant_KID.ini
+BoobiesArmorHeadGear	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Vigilant_KID.ini
+BoobiesArmorHeadGearHeavy	Primal Dragonslayer Armor/PrimalDragonslayerArmor.esp
+BoobiesArmorHeadGearLight	Star Guardian/StarGuardian.esp
+BoobiesArmorHorns	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorHornsHeavy	Azure Knight Armor/Azure Knight Armor.esp
+BoobiesArmorHornsLight	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_[FB] Manticore Armor_KID.ini
+BoobiesArmorPanties	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorPantiesHeavy	Azure Knight Armor/Azure Knight Armor.esp
+BoobiesArmorPantiesLight	Ancient Bone Armor/AncientBoneArmor.esp
+BoobiesArmorPauldron	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorPauldronHeavy	Azure Knight Armor/Azure Knight Armor.esp
+BoobiesArmorPauldronLight	Ancient Bone Armor/AncientBoneArmor.esp
+BoobiesArmorPiercing	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorPouch	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorPouchLight	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_Shino Tribal Huntress_KID.ini
+BoobiesArmorPouchPotion	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Vigilant_KID.ini
+BoobiesArmorRing	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorShoulderPad	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorShoulderPadHeavy	Royal Vanguard Armor/RoyalVanguardArmor.esp
+BoobiesArmorShoulderPadLight	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Crimson Blood Armor_KID.ini
+BoobiesArmorSkirt	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorSkirtHeavy	Azure Knight Armor/Azure Knight Armor.esp
+BoobiesArmorSkirtLight	Star Guardian/StarGuardian.esp
+BoobiesArmorSpineGuardLight	Ancient Bone Armor/AncientBoneArmor.esp
+BoobiesArmorStockings	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorStockingsHeavy	Dracania Armor/DracaniaArmor.esp
+BoobiesArmorStockingsLight	Ancient Bone Armor/AncientBoneArmor.esp
+BoobiesArmorTasset	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorTassetHeavy	Azure Knight Armor/Azure Knight Armor.esp
+BoobiesArmorTassetLight	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Crimson Blood Armor_KID.ini
+BoobiesArmorTrousers	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesArmorTrousersHeavy	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_[ELLE] Chaosrunner_KID.ini
+BoobiesArmorTrousersLight	OSL and BOOBIES Keywords (KID) - Armor Patches/SLAB_(SmolSaltLemon) Wine Duchess_KID.ini
+BoobiesArmorUnderwear	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_ARMOR_KID.ini
+BoobiesBookTypeCrafting	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_KID.ini
+BoobiesBookTypeJournal	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_CC_Content_KID.ini
+BoobiesBookTypeMissive	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_KID.ini
+BoobiesBookTypeRecipe	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_GENERAL_KID.ini
+BoobiesBookTypeSpellAlteration	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_3DNPC_KID.ini
+BoobiesBookTypeSpellConjuration	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_3DNPC_KID.ini
+BoobiesBookTypeSpellDestruction	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_3DNPC_KID.ini
+BoobiesBookTypeSpellIllusion	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Apocalypse_KID.ini
+BoobiesBookTypeSpellRestoration	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Apocalypse_KID.ini
+BoobiesWeapTypeBladeStaff	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_OCF_KID.ini
+BoobiesWeapTypeClaws	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_OCF_KID.ini
+BoobiesWeapTypeGlaive	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_PrvtI_HeavyArmory_KID.ini
+BoobiesWeapTypeGun	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_OCF_KID.ini
+BoobiesWeapTypeHalberd	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_FGCAegeanSentinelHalberd_KID.ini
+BoobiesWeapTypeKatana	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_3DNPC_KID.ini
+BoobiesWeapTypeKnuckles	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Vigilant_KID.ini
+BoobiesWeapTypeLance	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_OCF_KID.ini
+BoobiesWeapTypeNodachi	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_JSwords_KID.ini
+BoobiesWeapTypePike	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_OCF_KID.ini
+BoobiesWeapTypeQuarterstaff	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_OCF_KID.ini
+BoobiesWeapTypeRapier	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_Crimson Blood Armor_KID.ini
+BoobiesWeapTypeSaber	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_3DNPC_KID.ini
+BoobiesWeapTypeScythe	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_OCF_KID.ini
+BoobiesWeapTypeSpear	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_LegacyoftheDragonborn_KID.ini
+BoobiesWeapTypeTanto	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_PrvtI_HeavyArmory_KID.ini
+BoobiesWeapTypeTrident	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_LegacyoftheDragonborn_KID.ini
+BoobiesWeapTypeWakizashi	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_JSwords_KID.ini
+BookTypeCrafting	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_ImmersiveIcons_KID.ini
+BookTypeJournal	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_ImmersiveIcons_KID.ini
+BookTypeMissive	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_ImmersiveIcons_KID.ini
+BookTypeNote	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_ImmersiveIcons_KID.ini
+BookTypeRecipe	B.O.O.B.I.E.S (aka Immersive Icons)/BOOBIES_ImmersiveIcons_KID.ini
+CampfireBackpack	Campfire - Complete Camping System/Campfire.esm
+ClothingCirclet	Skyrim.esm
+ClothingFeet	Skyrim.esm
+ClothingHands	Skyrim.esm
+ClothingHead	Skyrim.esm
+ClothingNecklace	Skyrim.esm
+ClothingRing	Skyrim.esm
+DLC1ArmorMaterialDawnguard	Dawnguard.esm
+DLC1ArmorMaterialFalmerHardened	Dawnguard.esm
+DLC1ArmorMaterialHunter	Dawnguard.esm
+DLC1ArmorMaterialVampire	Dawnguard.esm
+DLC1WeapMaterialDragonbone	Dawnguard.esm
+DLC2ArmorMaterialBonemoldHeavy	Dragonborn.esm
+DLC2ArmorMaterialBonemoldLight	Dragonborn.esm
+DLC2ArmorMaterialChitinHeavy	Dragonborn.esm
+DLC2ArmorMaterialChitinLight	Dragonborn.esm
+DLC2ArmorMaterialMoragTong	Dragonborn.esm
+DLC2ArmorMaterialNordicHeavy	Dragonborn.esm
+DLC2ArmorMaterialNordicLight	Dragonborn.esm
+DLC2ArmorMaterialStalhrimHeavy	Dragonborn.esm
+DLC2ArmorMaterialStalhrimLight	Dragonborn.esm
+DLC2WeaponMaterialNordic	Dragonborn.esm
+DLC2WeaponMaterialStalhrim	Dragonborn.esm
+DaedricArtifact	Skyrim.esm
+MAG_FoodItemRaw	Gourmet - A Cooking Overhaul/Gourmet.esp
+MAG_FoodTypeAle	Gourmet - A Cooking Overhaul/Gourmet.esp
+MAG_FoodTypeWine	Gourmet - A Cooking Overhaul/Gourmet.esp
+OCF_AccessoryBag	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_AccessoryBag_Backpack	Legacy of the Dragonborn SSE/LotD_Keyword_Helper_KID.ini
+OCF_AccessoryJewelry	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_AlchDrink	Object Categorization Framework/ABA_KW-OCF_ALCH_KID.ini
+OCF_AlchDrinkAlcohol	Object Categorization Framework/OCF.esp
+OCF_AlchDrinkSoft	Object Categorization Framework/OCF.esp
+OCF_AlchFood_EggRaw	Object Categorization Framework/ABA_KW-OCF_ALCH_KID.ini
+OCF_AlchFood_FishRaw	Object Categorization Framework/ABA_KW-OCF_ALCH_KID.ini
+OCF_AlchFood_Ingredient	Object Categorization Framework/ABA_KW-OCF_ALCH_KID.ini
+OCF_AlchFood_IngredientDry	Object Categorization Framework/OCF.esp
+OCF_AlchFood_IngredientRaw	Object Categorization Framework/ABA_KW-OCF_ALCH_KID.ini
+OCF_AlchFood_IngredientWet	Object Categorization Framework/OCF.esp
+OCF_AlchFood_MeatRaw	Object Categorization Framework/ABA_KW-OCF_ALCH_KID.ini
+OCF_AlchFood_SeafoodRaw	Object Categorization Framework/ABA_KW-OCF_ALCH_KID.ini
+OCF_AmmoTypeArrow	Object Categorization Framework/OCF.esp
+OCF_AmmoTypeBolt	Object Categorization Framework/OCF.esp
+OCF_AnimalHideFurPlate	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_AnimalHideLeather	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_AnimalHideNetch	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_AnimalHideStrip	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_ArmorTypeFeet	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_ArmorTypeHands	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_ArmorTypeHead	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_BodyTypeCloak	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_BodyTypeUnderwear	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_BodyTypeUnderwearF_Bottom	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_BodyTypeUnderwearF_Full	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_BodyTypeUnderwearF_Top	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_BodyTypeUnderwearM	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_BookTextMap	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+OCF_BookTextRecipe	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_BookTextRecipe_Alchemy	Object Categorization Framework/ABA_KW-OCF_BOOK_KID.ini
+OCF_BookTextRecipe_Cooking	Object Categorization Framework/ABA_KW-OCF_BOOK_KID.ini
+OCF_BookTextRecipe_Crafting	Object Categorization Framework/ABA_KW-OCF_BOOK_KID.ini
+OCF_IngrPlant	Object Categorization Framework/ABA_KW-OCF_ALCH_KID.ini
+OCF_IngrRemains	Object Categorization Framework/ABA_KW-OCF_INGR_KID.ini
+OCF_KeyPlayerHome	Object Categorization Framework/ABA_KW-OCF_KEYM_KID.ini
+OCF_MiscMaterial	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscMaterialGeneral	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscMaterialSmithing	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscMaterial_Ingot	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscMaterial_Metal	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscMaterial_Ore	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscMaterial_Scrap	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscMaterial_Stone	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscPottery	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscTableware	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_MiscTreasure	Object Categorization Framework/ABA_KW-OCF_MISC_KID.ini
+OCF_Tool	Object Categorization Framework/ABA_KW-OCF_ARMO_KID.ini
+VendorItemAnimalHide	Skyrim.esm
+VendorItemAnimalPart	Skyrim.esm
+VendorItemClutter	Skyrim.esm
+VendorItemFireword	Skyrim.esm
+VendorItemGem	Skyrim.esm
+VendorItemOreIngot	Skyrim.esm
+VendorItemRecipe	Skyrim.esm
+VendorItemTool	Skyrim.esm
+WeapMaterialDaedric	Skyrim.esm
+WeapMaterialDraugr	Skyrim.esm
+WeapMaterialDraugrHoned	Skyrim.esm
+WeapMaterialDwarven	Skyrim.esm
+WeapMaterialEbony	Skyrim.esm
+WeapMaterialElven	Skyrim.esm
+WeapMaterialFalmer	Skyrim.esm
+WeapMaterialFalmerHoned	Skyrim.esm
+WeapMaterialGlass	Skyrim.esm
+WeapMaterialImperial	Skyrim.esm
+WeapMaterialIron	Skyrim.esm
+WeapMaterialOrcish	Skyrim.esm
+WeapMaterialSilver	Skyrim.esm
+WeapMaterialSteel	Skyrim.esm
+WeapMaterialWood	Skyrim.esm
+isCampfireTentItem	Campfire - Complete Camping System/Campfire.esm

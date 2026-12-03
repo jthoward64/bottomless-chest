@@ -1,0 +1,724 @@
+{
+  "id": "ocf",
+  "name": "Object Categorization Framework",
+  "description": "Finer categories from OCF's keywords. Needs OCF.",
+  "requires": [
+    "OCF.esp"
+  ],
+  "nodes": [
+    {
+      "name": "Weapons",
+      "storage": true,
+      "match": {
+        "formType": "Weapon"
+      },
+      "children": [
+        {
+          "name": "One-handed",
+          "match": {
+            "weaponType": [
+              "Sword",
+              "Dagger",
+              "WarAxe",
+              "Mace"
+            ]
+          }
+        },
+        {
+          "name": "Two-handed",
+          "match": {
+            "weaponType": [
+              "Greatsword",
+              "Battleaxe"
+            ]
+          }
+        },
+        {
+          "name": "Bows and crossbows",
+          "match": {
+            "weaponType": [
+              "Bow",
+              "Crossbow"
+            ]
+          }
+        },
+        {
+          "name": "Staves",
+          "match": {
+            "weaponType": "Staff"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ammo",
+      "storage": true,
+      "match": {
+        "formType": "Ammo"
+      },
+      "children": [
+        {
+          "name": "Arrows",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_AmmoTypeArrow"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Bolts",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_AmmoTypeBolt"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Armor",
+      "storage": true,
+      "match": {
+        "formType": "Armor",
+        "armorType": [
+          "Light",
+          "Heavy"
+        ]
+      },
+      "children": [
+        {
+          "name": "Shields",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorShield"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Heavy armor",
+          "match": {
+            "armorType": "Heavy"
+          }
+        },
+        {
+          "name": "Light armor",
+          "match": {
+            "armorType": "Light"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "storage": true,
+      "match": {
+        "formType": "Armor",
+        "keywords": {
+          "anyOf": [
+            "ArmorJewelry",
+            "ClothingRing",
+            "ClothingNecklace",
+            "ClothingCirclet",
+            "OCF_AccessoryJewelry"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Clothing",
+      "storage": true,
+      "match": {
+        "formType": "Armor",
+        "armorType": "Clothing"
+      },
+      "children": [
+        {
+          "name": "Bags and backpacks",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_AccessoryBag",
+                "OCF_AccessoryBag_Backpack",
+                "CampfireBackpack"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Underwear",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_BodyTypeUnderwear",
+                "OCF_BodyTypeUnderwearF_Top",
+                "OCF_BodyTypeUnderwearF_Bottom",
+                "OCF_BodyTypeUnderwearF_Full",
+                "OCF_BodyTypeUnderwearM"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Cloaks",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_BodyTypeCloak"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Full outfits",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_CoversAll"
+                ]
+              },
+              {
+                "keywords": [
+                  "AND_ArmorTop",
+                  "AND_ArmorBottom"
+                ]
+              },
+              {
+                "slots": [
+                  32
+                ],
+                "keywords": {
+                  "noneOf": [
+                    "AND_ArmorTop",
+                    "AND_ArmorBottom"
+                  ]
+                }
+              },
+              {
+                "slots": [
+                  46,
+                  56
+                ],
+                "anyOf": [
+                  {
+                    "slots": [
+                      49,
+                      52,
+                      53,
+                      54
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Tops",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_ArmorTop"
+                ]
+              },
+              {
+                "slots": [
+                  46,
+                  56
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Bottoms",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_ArmorBottom"
+                ]
+              },
+              {
+                "slots": [
+                  49,
+                  52,
+                  53,
+                  54
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Shoes",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  37
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingFeet",
+                    "OCF_ArmorTypeFeet"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "Gloves",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  33
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingHands",
+                    "OCF_ArmorTypeHands"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "Headwear",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  30,
+                  31,
+                  41,
+                  43
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingHead",
+                    "OCF_ArmorTypeHead"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "Accessories",
+          "match": {}
+        }
+      ]
+    },
+    {
+      "name": "Potions",
+      "storage": true,
+      "quickStore": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": "Potion"
+      }
+    },
+    {
+      "name": "Poisons",
+      "storage": true,
+      "quickStore": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": "Poison"
+      }
+    },
+    {
+      "name": "Food and drink",
+      "id": "food",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": [
+          "Food",
+          "Drink"
+        ]
+      },
+      "children": [
+        {
+          "name": "Drinks",
+          "id": "food/drinks",
+          "match": {
+            "anyOf": [
+              {
+                "alchemyType": "Drink"
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "OCF_AlchDrink",
+                    "OCF_AlchDrinkAlcohol",
+                    "OCF_AlchDrinkSoft"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "Raw food",
+          "id": "food/raw",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_AlchFood_MeatRaw",
+                "OCF_AlchFood_FishRaw",
+                "OCF_AlchFood_SeafoodRaw",
+                "OCF_AlchFood_EggRaw",
+                "OCF_AlchFood_IngredientRaw"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Cooking ingredients",
+          "id": "food/cooking",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_AlchFood_Ingredient",
+                "OCF_AlchFood_IngredientWet",
+                "OCF_AlchFood_IngredientDry"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Drinks (Gourmet)",
+          "id": "food/gourmet-drinks",
+          "requires": [
+            "Gourmet.esp"
+          ],
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "MAG_FoodTypeAle",
+                "MAG_FoodTypeWine"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Raw food (Gourmet)",
+          "id": "food/gourmet-raw",
+          "requires": [
+            "Gourmet.esp"
+          ],
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "MAG_FoodItemRaw"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ingredients",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "Ingredient"
+      },
+      "children": [
+        {
+          "name": "Plants and fungi",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_IngrPlant"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Animal parts",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_IngrRemains"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Camping gear",
+      "id": "campfire",
+      "storage": true,
+      "requires": [
+        "Campfire.esm"
+      ],
+      "items": [
+        "Campfire.esm|0x02564C",
+        "Campfire.esm|0x02E68E",
+        "Campfire.esm|0x02E68F",
+        "Campfire.esm|0x02EC4A"
+      ],
+      "match": {
+        "keywords": {
+          "anyOf": [
+            "isCampfireTentItem"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crafting materials",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "items": [
+        "HearthFires.esm|0x00300E",
+        "HearthFires.esm|0x00300F",
+        "HearthFires.esm|0x003011",
+        "HearthFires.esm|0x003012",
+        "HearthFires.esm|0x003035",
+        "HearthFires.esm|0x00303F",
+        "HearthFires.esm|0x003043",
+        "HearthFires.esm|0x00306C",
+        "HearthFires.esm|0x005A68",
+        "HearthFires.esm|0x005A69"
+      ],
+      "match": {
+        "formType": "MiscItem",
+        "keywords": {
+          "anyOf": [
+            "OCF_MiscMaterial",
+            "OCF_MiscMaterialSmithing",
+            "OCF_MiscMaterialGeneral",
+            "OCF_MiscMaterial_Ingot",
+            "OCF_MiscMaterial_Ore",
+            "OCF_AnimalHideLeather",
+            "OCF_AnimalHideFurPlate",
+            "OCF_AnimalHideStrip",
+            "OCF_AnimalHideNetch",
+            "VendorItemOreIngot",
+            "VendorItemAnimalHide",
+            "VendorItemAnimalPart",
+            "VendorItemGem"
+          ]
+        }
+      },
+      "children": [
+        {
+          "name": "Building materials",
+          "items": [
+            "HearthFires.esm|0x00300E",
+            "HearthFires.esm|0x00300F",
+            "HearthFires.esm|0x003011",
+            "HearthFires.esm|0x003012",
+            "HearthFires.esm|0x003035",
+            "HearthFires.esm|0x00303F",
+            "HearthFires.esm|0x003043",
+            "HearthFires.esm|0x00306C",
+            "HearthFires.esm|0x005A68",
+            "HearthFires.esm|0x005A69"
+          ],
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_MiscMaterial_Metal",
+                "OCF_MiscMaterial_Stone"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Ores and ingots",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_MiscMaterial_Ingot",
+                "OCF_MiscMaterial_Ore",
+                "OCF_MiscMaterial_Scrap",
+                "VendorItemOreIngot"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Hides and leather",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_AnimalHideLeather",
+                "OCF_AnimalHideFurPlate",
+                "OCF_AnimalHideStrip",
+                "OCF_AnimalHideNetch",
+                "VendorItemAnimalHide"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Gems",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemGem"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Soul gems",
+      "storage": true,
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "SoulGem"
+      }
+    },
+    {
+      "name": "Books",
+      "storage": true,
+      "match": {
+        "formType": "Book"
+      },
+      "children": [
+        {
+          "name": "Spell tomes",
+          "match": {
+            "bookType": "SpellTome"
+          }
+        },
+        {
+          "name": "Skill books",
+          "match": {
+            "bookType": "SkillBook"
+          }
+        },
+        {
+          "name": "Recipes",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_BookTextRecipe",
+                "OCF_BookTextRecipe_Alchemy",
+                "OCF_BookTextRecipe_Cooking",
+                "OCF_BookTextRecipe_Crafting",
+                "VendorItemRecipe"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Maps",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_BookTextMap"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Notes and letters",
+          "match": {
+            "bookType": "Note"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Scrolls",
+      "storage": true,
+      "match": {
+        "formType": "Scroll"
+      }
+    },
+    {
+      "name": "Keys",
+      "storage": true,
+      "match": {
+        "formType": "Key"
+      },
+      "children": [
+        {
+          "name": "Home keys",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_KeyPlayerHome"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Miscellaneous",
+      "storage": true,
+      "match": {
+        "formType": [
+          "MiscItem",
+          "Light"
+        ]
+      },
+      "children": [
+        {
+          "name": "Tools",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_Tool",
+                "VendorItemTool"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Treasure",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_MiscTreasure"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Tableware and clutter",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "OCF_MiscTableware",
+                "OCF_MiscPottery",
+                "VendorItemClutter"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

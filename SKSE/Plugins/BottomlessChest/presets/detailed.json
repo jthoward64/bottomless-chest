@@ -1,0 +1,1051 @@
+{
+  "id": "detailed",
+  "name": "Detailed vanilla",
+  "description": "The game's own keywords taken further, with a storage for every subcategory: weapons and armor by material, jewelry by kind, drinks apart from food.",
+  "nodes": [
+    {
+      "name": "Daedric artifacts",
+      "match": {
+        "keywords": {
+          "anyOf": [
+            "DaedricArtifact"
+          ]
+        }
+      },
+      "storage": true
+    },
+    {
+      "name": "Weapons",
+      "match": {
+        "formType": "Weapon"
+      },
+      "children": [
+        {
+          "name": "Staves",
+          "match": {
+            "weaponType": "Staff"
+          },
+          "storage": true
+        },
+        {
+          "name": "Iron",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialIron"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Steel",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialSteel"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Imperial",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialImperial"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Orcish",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialOrcish"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Dwarven",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialDwarven"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Elven",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialElven"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Glass",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialGlass"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Ebony",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialEbony"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Daedric",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialDaedric"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Dragonbone",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "DLC1WeapMaterialDragonbone"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Stalhrim",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "DLC2WeaponMaterialStalhrim"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Nordic",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "DLC2WeaponMaterialNordic"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Ancient Nord",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialDraugr",
+                "WeapMaterialDraugrHoned"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Falmer",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialFalmer",
+                "WeapMaterialFalmerHoned"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Silver",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialSilver"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Wood",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "WeapMaterialWood"
+              ]
+            }
+          },
+          "storage": true
+        }
+      ],
+      "storage": true
+    },
+    {
+      "name": "Ammo",
+      "match": {
+        "formType": "Ammo"
+      },
+      "storage": true
+    },
+    {
+      "name": "Armor",
+      "match": {
+        "formType": "Armor",
+        "armorType": [
+          "Light",
+          "Heavy"
+        ]
+      },
+      "children": [
+        {
+          "name": "Shields",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorShield"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Hide and fur",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialHide"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Leather",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialLeather"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Studded and scaled",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialStudded",
+                "ArmorMaterialScaled"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Iron",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialIron",
+                "ArmorMaterialIronBanded"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Steel",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialSteel",
+                "ArmorMaterialSteelPlate"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Imperial",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialImperialLight",
+                "ArmorMaterialImperialStudded",
+                "ArmorMaterialImperialHeavy"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Stormcloak",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialStormcloak",
+                "ArmorMaterialBearStormcloak"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Forsworn",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialForsworn",
+                "ArmorMaterialMS02Forsworn"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Orcish",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialOrcish"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Dwarven",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialDwarven"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Elven",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialElven",
+                "ArmorMaterialElvenGilded"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Glass",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialGlass"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Ebony",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialEbony"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Dragonscale",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialDragonscale"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Dragonplate",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialDragonplate"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Daedric",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialDaedric"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Falmer",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialFalmer",
+                "DLC1ArmorMaterialFalmerHardened"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Nordic",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "DLC2ArmorMaterialNordicLight",
+                "DLC2ArmorMaterialNordicHeavy"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Stalhrim",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "DLC2ArmorMaterialStalhrimLight",
+                "DLC2ArmorMaterialStalhrimHeavy"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Chitin",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "DLC2ArmorMaterialChitinLight",
+                "DLC2ArmorMaterialChitinHeavy"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Bonemold",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "DLC2ArmorMaterialBonemoldLight",
+                "DLC2ArmorMaterialBonemoldHeavy"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Guild and faction",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ArmorMaterialThievesGuild",
+                "ArmorMaterialThievesGuildLeader",
+                "ArmorDarkBrotherhood",
+                "ArmorNightingale",
+                "ArmorMaterialBlades",
+                "ArmorMaterialPenitus",
+                "DLC1ArmorMaterialDawnguard",
+                "DLC1ArmorMaterialVampire",
+                "DLC1ArmorMaterialHunter",
+                "DLC2ArmorMaterialMoragTong"
+              ]
+            }
+          },
+          "storage": true
+        }
+      ],
+      "storage": true
+    },
+    {
+      "name": "Jewelry",
+      "match": {
+        "formType": "Armor",
+        "keywords": {
+          "anyOf": [
+            "ArmorJewelry",
+            "ClothingRing",
+            "ClothingNecklace",
+            "ClothingCirclet"
+          ]
+        }
+      },
+      "children": [
+        {
+          "name": "Rings",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ClothingRing"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Necklaces",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ClothingNecklace"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Circlets",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "ClothingCirclet"
+              ]
+            }
+          },
+          "storage": true
+        }
+      ],
+      "storage": true
+    },
+    {
+      "name": "Clothing",
+      "match": {
+        "formType": "Armor",
+        "armorType": "Clothing"
+      },
+      "children": [
+        {
+          "name": "Full outfits",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_CoversAll"
+                ]
+              },
+              {
+                "keywords": [
+                  "AND_ArmorTop",
+                  "AND_ArmorBottom"
+                ]
+              },
+              {
+                "slots": [
+                  32
+                ],
+                "keywords": {
+                  "noneOf": [
+                    "AND_ArmorTop",
+                    "AND_ArmorBottom"
+                  ]
+                }
+              },
+              {
+                "slots": [
+                  46,
+                  56
+                ],
+                "anyOf": [
+                  {
+                    "slots": [
+                      49,
+                      52,
+                      53,
+                      54
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "storage": true
+        },
+        {
+          "name": "Tops",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_ArmorTop"
+                ]
+              },
+              {
+                "slots": [
+                  46,
+                  56
+                ]
+              }
+            ]
+          },
+          "storage": true
+        },
+        {
+          "name": "Bottoms",
+          "match": {
+            "anyOf": [
+              {
+                "keywords": [
+                  "AND_ArmorBottom"
+                ]
+              },
+              {
+                "slots": [
+                  49,
+                  52,
+                  53,
+                  54
+                ]
+              }
+            ]
+          },
+          "storage": true
+        },
+        {
+          "name": "Shoes",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  37
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingFeet"
+                  ]
+                }
+              }
+            ]
+          },
+          "storage": true
+        },
+        {
+          "name": "Gloves",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  33
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingHands"
+                  ]
+                }
+              }
+            ]
+          },
+          "storage": true
+        },
+        {
+          "name": "Headwear",
+          "match": {
+            "anyOf": [
+              {
+                "slots": [
+                  30,
+                  31,
+                  41,
+                  43
+                ]
+              },
+              {
+                "keywords": {
+                  "anyOf": [
+                    "ClothingHead"
+                  ]
+                }
+              }
+            ]
+          },
+          "storage": true
+        },
+        {
+          "name": "Accessories",
+          "match": {},
+          "storage": true
+        }
+      ],
+      "storage": true
+    },
+    {
+      "name": "Potions",
+      "storage": true,
+      "quickStore": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": "Potion"
+      }
+    },
+    {
+      "name": "Poisons",
+      "quickStore": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": "Poison"
+      },
+      "storage": true
+    },
+    {
+      "name": "Food and drink",
+      "id": "food",
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "Potion",
+        "alchemyType": [
+          "Food",
+          "Drink"
+        ]
+      },
+      "children": [
+        {
+          "name": "Drinks (Gourmet)",
+          "id": "food/gourmet-drinks",
+          "requires": [
+            "Gourmet.esp"
+          ],
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "MAG_FoodTypeAle",
+                "MAG_FoodTypeWine"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Raw food (Gourmet)",
+          "id": "food/gourmet-raw",
+          "requires": [
+            "Gourmet.esp"
+          ],
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "MAG_FoodItemRaw"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Drinks",
+          "id": "food/drinks",
+          "match": {
+            "alchemyType": "Drink"
+          },
+          "storage": true
+        },
+        {
+          "name": "Raw meat and fish",
+          "id": "food/raw",
+          "items": [
+            "Skyrim.esm|0x065C99",
+            "Skyrim.esm|0x065C9A",
+            "Skyrim.esm|0x065C9B",
+            "Skyrim.esm|0x065C9C",
+            "Skyrim.esm|0x065C9D",
+            "Skyrim.esm|0x065C9E",
+            "Skyrim.esm|0x065C9F",
+            "Skyrim.esm|0x0669A2",
+            "Skyrim.esm|0x0669A4",
+            "Skyrim.esm|0x0EBA03",
+            "Skyrim.esm|0x0EDB2E",
+            "Skyrim.esm|0x0F2011",
+            "Skyrim.esm|0x10211A",
+            "HearthFires.esm|0x003540",
+            "Dragonborn.esm|0x03BD14",
+            "Dragonborn.esm|0x03BD15",
+            "Dragonborn.esm|0x03D125"
+          ],
+          "match": {},
+          "storage": true
+        }
+      ],
+      "storage": true
+    },
+    {
+      "name": "Ingredients",
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "Ingredient"
+      },
+      "storage": true
+    },
+    {
+      "name": "Camping gear",
+      "id": "campfire",
+      "storage": true,
+      "requires": [
+        "Campfire.esm"
+      ],
+      "items": [
+        "Campfire.esm|0x02564C",
+        "Campfire.esm|0x02E68E",
+        "Campfire.esm|0x02E68F",
+        "Campfire.esm|0x02EC4A"
+      ],
+      "match": {
+        "keywords": {
+          "anyOf": [
+            "isCampfireTentItem"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crafting materials",
+      "quickStore": true,
+      "crafting": true,
+      "items": [
+        "HearthFires.esm|0x00300E",
+        "HearthFires.esm|0x00300F",
+        "HearthFires.esm|0x003011",
+        "HearthFires.esm|0x003012",
+        "HearthFires.esm|0x003035",
+        "HearthFires.esm|0x00303F",
+        "HearthFires.esm|0x003043",
+        "HearthFires.esm|0x00306C",
+        "HearthFires.esm|0x005A68",
+        "HearthFires.esm|0x005A69"
+      ],
+      "match": {
+        "formType": "MiscItem",
+        "keywords": {
+          "anyOf": [
+            "VendorItemOreIngot",
+            "VendorItemAnimalHide",
+            "VendorItemAnimalPart",
+            "VendorItemGem",
+            "VendorItemFireword"
+          ]
+        }
+      },
+      "children": [
+        {
+          "name": "Building materials",
+          "items": [
+            "HearthFires.esm|0x00300E",
+            "HearthFires.esm|0x00300F",
+            "HearthFires.esm|0x003011",
+            "HearthFires.esm|0x003012",
+            "HearthFires.esm|0x003035",
+            "HearthFires.esm|0x00303F",
+            "HearthFires.esm|0x003043",
+            "HearthFires.esm|0x00306C",
+            "HearthFires.esm|0x005A68",
+            "HearthFires.esm|0x005A69"
+          ],
+          "match": {},
+          "storage": true
+        },
+        {
+          "name": "Ores and ingots",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemOreIngot"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Hides and leather",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemAnimalHide"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Gems",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemGem"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Animal parts",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemAnimalPart"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Firewood",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemFireword"
+              ]
+            }
+          },
+          "storage": true
+        }
+      ],
+      "storage": true
+    },
+    {
+      "name": "Soul gems",
+      "quickStore": true,
+      "crafting": true,
+      "match": {
+        "formType": "SoulGem"
+      },
+      "storage": true
+    },
+    {
+      "name": "Books",
+      "match": {
+        "formType": "Book"
+      },
+      "children": [
+        {
+          "name": "Spell tomes",
+          "match": {
+            "bookType": "SpellTome"
+          },
+          "storage": true
+        },
+        {
+          "name": "Skill books",
+          "match": {
+            "bookType": "SkillBook"
+          },
+          "storage": true
+        },
+        {
+          "name": "Recipes",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemRecipe"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Notes and letters",
+          "match": {
+            "bookType": "Note"
+          },
+          "storage": true
+        }
+      ],
+      "storage": true
+    },
+    {
+      "name": "Scrolls",
+      "match": {
+        "formType": "Scroll"
+      },
+      "storage": true
+    },
+    {
+      "name": "Keys",
+      "match": {
+        "formType": "Key"
+      },
+      "storage": true
+    },
+    {
+      "name": "Miscellaneous",
+      "match": {
+        "formType": [
+          "MiscItem",
+          "Light"
+        ]
+      },
+      "children": [
+        {
+          "name": "Tools",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemTool"
+              ]
+            }
+          },
+          "storage": true
+        },
+        {
+          "name": "Clutter",
+          "match": {
+            "keywords": {
+              "anyOf": [
+                "VendorItemClutter"
+              ]
+            }
+          },
+          "storage": true
+        }
+      ],
+      "storage": true
+    }
+  ]
+}

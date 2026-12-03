@@ -1,0 +1,29 @@
+FormKey: 000800:BottomlessChest.esp
+EditorID: BCHoldingCell
+Flags:
+- IsInteriorCell
+Lighting:
+  AmbientColor: '#00808080'
+  DirectionalColor: '#00000000'
+  FogNearColor: '#00000000'
+  FogPower: 1
+  AmbientColors:
+    DirectionalXPlus: '#00000000'
+    DirectionalXMinus: '#00000000'
+    DirectionalYPlus: '#00000000'
+    DirectionalYMinus: '#00000000'
+    DirectionalZPlus: '#00000000'
+    DirectionalZMinus: '#00000000'
+    Specular: '#00000000'
+  FogFarColor: '#00000000'
+  FogMax: 1
+WaterHeight: 0
+Persistent:
+- MutagenObjectType: PlacedObject
+  FormKey: 000801:BottomlessChest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: BCAnchorRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00003B:Skyrim.esm
+  Placement: {}

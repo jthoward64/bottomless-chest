@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Native",
+      "type": "process",
+      "command": "cmake",
+      "args": ["--workflow", "--preset", "release"],
+      "options": { "cwd": "${workspaceFolder}/native" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Test",
+      "type": "shell",
+      "command": "cmake --workflow --preset tests",
+      "options": { "cwd": "${workspaceFolder}/native/tests" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Package Bottomless Chest",
+      "type": "process",
+      "command": "python3",
+      "args": ["tools/package.py"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "Build Native",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+version = 1
+
+[[annotations]]
+path = [".gitmodules", "mise.toml", "mise.lock", "**.json", "plugin/**", "PrismaUI/**", "SKSE/**"]
+SPDX-FileCopyrightText = "2026 Tag Howard <tag@jthoward.dev>"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+# copied verbatim from the Prisma UI API header download, which carries no license
+[[annotations]]
+path = "native/external/prisma/PrismaUI_API.h"
+SPDX-FileCopyrightText = "Prisma UI authors"
+SPDX-License-Identifier = "LicenseRef-PrismaUI-API"

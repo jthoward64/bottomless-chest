@@ -1,0 +1,44 @@
+<!doctype html>
+<!--
+SPDX-FileCopyrightText: 2026 Tag Howard <tag@jthoward.dev>
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<!-- The chest's window outside the game; see preview.js. Serve the repository root: python3 -m http.server -->
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Bottomless Chest preview</title>
+	<style>
+		html body { background: #4a5462; }
+		#preview-bar { position: absolute; left: 8px; top: 8px; font: 13px sans-serif; color: #fff; display: flex; gap: 6px; z-index: 10; }
+		#preview-bar button { font: inherit; }
+	</style>
+</head>
+<body>
+	<div id="preview-bar">
+		<button data-mode="launcher">Chest</button>
+		<button data-mode="deposit">Deposit spell</button>
+		<button id="preview-lost">Toggle lost &amp; found</button>
+		<button id="preview-relics">Toggle relic search</button>
+	</div>
+	<div id="app" class="hidden"></div>
+	<div id="toast"></div>
+	<script>
+		// a fresh query on every load, so the browser never runs a cached copy of the files being worked on
+		(function () {
+			const v = "?v=" + Date.now();
+			const css = document.createElement("link");
+			css.rel = "stylesheet";
+			css.href = "../../PrismaUI/views/BottomlessChest/style.css" + v;
+			document.head.appendChild(css);
+			["preview.js", "../../PrismaUI/views/BottomlessChest/app.js"].forEach(src => {
+				const el = document.createElement("script");
+				el.src = src + v;
+				el.async = false;
+				document.body.appendChild(el);
+			});
+		})();
+	</script>
+</body>
+</html>

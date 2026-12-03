@@ -1,0 +1,3 @@
+PrismaUI_API.h is distributed with Prisma UI with this notice as its only grant:
+
+    For modders: Copy this file into your own project if you wish to use this API.

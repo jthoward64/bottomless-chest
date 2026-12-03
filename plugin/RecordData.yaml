@@ -1,0 +1,15 @@
+SpriggitSource:
+  PackageName: Spriggit.Yaml.Skyrim
+  Version: 0.41
+ModKey: BottomlessChest.esp
+GameRelease: SkyrimSE
+ModHeader:
+  Flags:
+  - Small
+  Stats:
+    Version: 1.7
+  Author: Tag Howard
+  Description: Bottomless Chest - a placeable chest with sorted, unlimited storage
+  MasterReferences:
+  - Master: Skyrim.esm
+    FileSize: 0

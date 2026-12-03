@@ -1,0 +1,48 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "release",
+      "displayName": "Release, cross-built with clang-cl against an xwin splat",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/../build/native",
+      "environment": {
+        "BOTTOMLESS_TOOLCHAINS": "$penv{HOME}/Projects/.toolchains"
+      },
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_TOOLCHAIN_FILE": "$env{BOTTOMLESS_TOOLCHAINS}/vcpkg/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_CHAINLOAD_TOOLCHAIN_FILE": "$env{BOTTOMLESS_TOOLCHAINS}/fo4-mcp-msvc/clang-cl-win64.cmake",
+        "VCPKG_OVERLAY_TRIPLETS": "${sourceDir}/triplets",
+        "VCPKG_OVERLAY_PORTS": "${sourceDir}/ports",
+        "VCPKG_TARGET_TRIPLET": "x64-windows-static-md-clangcl",
+        "VCPKG_HOST_TRIPLET": "x64-linux",
+        "ENABLE_SKYRIM_VR": "OFF",
+        "BUILD_TESTS": "OFF",
+        "COMMONLIB_INI": "ON",
+        "COMMONLIB_ENABLE_IPO": "OFF"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "release",
+      "configurePreset": "release"
+    }
+  ],
+  "workflowPresets": [
+    {
+      "name": "release",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "release"
+        },
+        {
+          "type": "build",
+          "name": "release"
+        }
+      ]
+    }
+  ]
+}
