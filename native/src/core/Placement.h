@@ -30,4 +30,23 @@ namespace BC::Core
 
 	// a_max of 0 or less is no limit
 	[[nodiscard]] bool AtChestLimit(std::size_t a_placed, std::int32_t a_max);
+
+	// which crafting stations get the crafting storages; each level allows everything the one before does
+	enum class CraftingReach : std::int32_t
+	{
+		kCell = 0,      // a placed chest in the station's cell
+		kLocation = 1,  // or in the station's location, holds aside
+		kAnywhere = 2,
+	};
+
+	// out-of-range values clamp to the nearest level
+	[[nodiscard]] CraftingReach CraftingReachFromIni(std::int32_t a_value);
+
+	struct ChestNearby
+	{
+		bool cell{ false };      // a placed chest shares the cell
+		bool location{ false };  // a placed chest shares the location
+	};
+
+	[[nodiscard]] bool StationReached(CraftingReach a_level, const ChestNearby& a_nearby);
 }

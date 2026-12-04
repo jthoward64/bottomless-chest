@@ -45,3 +45,31 @@ TEST_CASE("placement: the chest limit, with zero or less meaning none")
 	CHECK_FALSE(AtChestLimit(50, 0));
 	CHECK_FALSE(AtChestLimit(50, -1));
 }
+
+TEST_CASE("crafting reach: INI values map to levels and clamp")
+{
+	CHECK(CraftingReachFromIni(0) == CraftingReach::kCell);
+	CHECK(CraftingReachFromIni(1) == CraftingReach::kLocation);
+	CHECK(CraftingReachFromIni(2) == CraftingReach::kAnywhere);
+	CHECK(CraftingReachFromIni(-5) == CraftingReach::kCell);
+	CHECK(CraftingReachFromIni(9) == CraftingReach::kAnywhere);
+}
+
+TEST_CASE("crafting reach: cell needs a chest in the cell")
+{
+	CHECK(StationReached(CraftingReach::kCell, { .cell = true }));
+	CHECK_FALSE(StationReached(CraftingReach::kCell, { .location = true }));
+	CHECK_FALSE(StationReached(CraftingReach::kCell, {}));
+}
+
+TEST_CASE("crafting reach: location adds a chest in the location")
+{
+	CHECK(StationReached(CraftingReach::kLocation, { .cell = true }));
+	CHECK(StationReached(CraftingReach::kLocation, { .location = true }));
+	CHECK_FALSE(StationReached(CraftingReach::kLocation, {}));
+}
+
+TEST_CASE("crafting reach: anywhere needs no chest")
+{
+	CHECK(StationReached(CraftingReach::kAnywhere, {}));
+}

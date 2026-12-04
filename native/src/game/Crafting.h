@@ -7,7 +7,7 @@
 namespace BC::Crafting
 {
 	// The player sat at a crafting station: brings the crafting storages to the player, disabled and
-	// player-owned, when the station shares the placed chest's cell or location
+	// player-owned, when iCraftingReach lets that station have them
 	void OnStationEntered(RE::TESObjectREFR* a_station);
 
 	// Every storage outside the hidden cell goes back there, enabled

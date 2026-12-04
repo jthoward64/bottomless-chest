@@ -137,6 +137,13 @@ namespace BC::Chest
 			return ref && !ref->IsDeleted() ? ref : nullptr;
 		}
 
+		// a_ref's location, or null when it is a hold, which spans too much to count as the chest's place
+		RE::BGSLocation* ChestPlace(const RE::TESObjectREFR* a_ref)
+		{
+			const auto location = a_ref->GetCurrentLocation();
+			return location && Forms::Get().hold && location->HasKeyword(Forms::Get().hold) ? nullptr : location;
+		}
+
 		// oldest first; drops IDs that no longer name a chest
 		std::vector<RE::TESObjectREFR*> Placed()
 		{
@@ -215,10 +222,7 @@ namespace BC::Chest
 		if (!a_ref) {
 			return nullptr;
 		}
-		auto location = a_ref->GetCurrentLocation();
-		if (location && Forms::Get().hold && location->HasKeyword(Forms::Get().hold)) {
-			location = nullptr;  // a hold spans too much to count as the chest's place
-		}
+		const auto location = ChestPlace(a_ref);
 		for (const auto chest : Placed()) {
 			if (chest->GetParentCell() == a_ref->GetParentCell()) {
 				return chest;
@@ -228,6 +232,20 @@ namespace BC::Chest
 			}
 		}
 		return nullptr;
+	}
+
+	Core::ChestNearby Nearby(const RE::TESObjectREFR* a_ref)
+	{
+		Core::ChestNearby out;
+		if (!a_ref) {
+			return out;
+		}
+		const auto location = ChestPlace(a_ref);
+		for (const auto chest : Placed()) {
+			out.cell = out.cell || chest->GetParentCell() == a_ref->GetParentCell();
+			out.location = out.location || (location && chest->GetCurrentLocation() == location);
+		}
+		return out;
 	}
 
 	std::vector<Model> Models()

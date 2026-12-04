@@ -6,6 +6,7 @@
 
 #include "game/Chest.h"
 #include "game/Forms.h"
+#include "game/Settings.h"
 #include "game/State.h"
 #include "game/Storage.h"
 
@@ -23,7 +24,7 @@ namespace BC::Crafting
 
 	void OnStationEntered(RE::TESObjectREFR* a_station)
 	{
-		if (!IsCraftingStation(a_station) || !Chest::With(a_station)) {
+		if (!IsCraftingStation(a_station) || !Core::StationReached(Settings::CraftingReach(), Chest::Nearby(a_station))) {
 			return;
 		}
 		const auto player = RE::PlayerCharacter::GetSingleton();

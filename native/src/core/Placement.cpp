@@ -30,4 +30,22 @@ namespace BC::Core
 	{
 		return a_max > 0 && a_placed >= static_cast<std::size_t>(a_max);
 	}
+
+	CraftingReach CraftingReachFromIni(std::int32_t a_value)
+	{
+		return static_cast<CraftingReach>(std::clamp(a_value, static_cast<std::int32_t>(CraftingReach::kCell), static_cast<std::int32_t>(CraftingReach::kAnywhere)));
+	}
+
+	bool StationReached(CraftingReach a_level, const ChestNearby& a_nearby)
+	{
+		switch (a_level) {
+		case CraftingReach::kAnywhere:
+			return true;
+		case CraftingReach::kLocation:
+			return a_nearby.cell || a_nearby.location;
+		case CraftingReach::kCell:
+			break;
+		}
+		return a_nearby.cell;
+	}
 }
