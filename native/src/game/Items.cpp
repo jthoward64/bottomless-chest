@@ -206,16 +206,8 @@ namespace BC::Items
 		if (!xList) {
 			return false;
 		}
-		if (xList->HasType<RE::ExtraWorn>() || xList->HasType<RE::ExtraWornLeft>() || xList->HasQuestObjectAlias()) {
-			return true;
-		}
-		const auto type = a_instance.object->GetFormType();
-		return (type == RE::FormType::Weapon || type == RE::FormType::Armor) && xList->HasType<RE::ExtraHotkey>();
-	}
-
-	bool IsEquippable(const RE::TESBoundObject* a_object)
-	{
-		return Core::IsEquippable(KindOf(a_object));
+		return xList->HasType<RE::ExtraWorn>() || xList->HasType<RE::ExtraWornLeft>() || xList->HasQuestObjectAlias() ||
+		       xList->HasType<RE::ExtraHotkey>();
 	}
 
 	bool IsExcludedFromAutoStore(RE::TESBoundObject* a_object)

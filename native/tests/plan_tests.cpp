@@ -35,7 +35,6 @@ namespace
 		s.object = a_object;
 		s.count = a_count;
 		s.hasExtra = a_extra;
-		s.equippable = a_object != kPotion;
 		return s;
 	}
 
@@ -88,16 +87,6 @@ namespace
 	using CountMap = std::map<std::size_t, std::int32_t>;
 }
 
-TEST_CASE("plan: equippable kinds")
-{
-	for (const auto k : { ItemKind::kWeapon, ItemKind::kArmor, ItemKind::kAmmo, ItemKind::kLight }) {
-		CHECK(IsEquippable(k));
-	}
-	for (const auto k : { ItemKind::kOther, ItemKind::kPotion, ItemKind::kIngredient, ItemKind::kBook, ItemKind::kScroll, ItemKind::kSoulGem, ItemKind::kMisc, ItemKind::kKey }) {
-		CHECK(!IsEquippable(k));
-	}
-}
-
 TEST_CASE("store: everything routable moves whole to its storage")
 {
 	const auto p = Store({ S(kSword, 2), S(kPotion, 5) });
@@ -124,21 +113,20 @@ TEST_CASE("store: excluded and protected stacks are never moved or even routed")
 {
 	auto gold = S(kPotion, 100);
 	gold.excluded = true;
-	const auto p = Store({ gold, Protected(S(kPotion, 1, true)), S(kPotion, 3) });
+	const auto p = Store({ gold, Protected(S(kPotion, 1, true)), S(kPotion, 3, true) });
 	CHECK(Counts(p.moves) == (CountMap{ { 2, 3 } }));
 	CHECK(p.routed == std::vector<std::size_t>{ 2 });
 }
 
-TEST_CASE("store: a protected copy of an equippable item guards its plain stack but not its other extra-data copies")
+TEST_CASE("store: a protected copy guards its plain stack but not its other extra-data copies")
 {
 	const auto p = Store({ Protected(S(kSword, 1, true)), S(kSword, 3), S(kSword, 1, true) });
 	CHECK(Counts(p.moves) == (CountMap{ { 2, 1 } }));
 }
 
-TEST_CASE("store: a protected copy of a non-equippable item does not guard the rest")
+TEST_CASE("store: a favourited potion guards its plain stack too")
 {
-	const auto p = Store({ Protected(S(kPotion, 1, true)), S(kPotion, 4) });
-	CHECK(Counts(p.moves) == (CountMap{ { 1, 4 } }));
+	CHECK(Store({ Protected(S(kPotion, 1, true)), S(kPotion, 4) }).moves.empty());
 }
 
 TEST_CASE("store: keep N leaves N with the player, taken from the plain stack first")
@@ -163,9 +151,9 @@ TEST_CASE("store: copies that stay anyway count towards keep")
 {
 	auto excluded = S(kPotion, 2, true);
 	excluded.excluded = true;
-	const auto p = Store({ Protected(S(kPotion, 3, true)), excluded, S(kPotion, 10) }, false, { { kPotion, 4 } });
+	const auto p = Store({ Protected(S(kPotion, 3, true)), excluded, S(kPotion, 10, true) }, false, { { kPotion, 4 } });
 	CHECK(Counts(p.moves) == (CountMap{ { 2, 10 } }));
-	const auto q = Store({ Protected(S(kPotion, 3, true)), S(kPotion, 10) }, false, { { kPotion, 5 } });
+	const auto q = Store({ Protected(S(kPotion, 3, true)), S(kPotion, 10, true) }, false, { { kPotion, 5 } });
 	CHECK(Counts(q.moves) == (CountMap{ { 1, 8 } }));
 }
 

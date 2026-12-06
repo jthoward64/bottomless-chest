@@ -118,7 +118,6 @@ namespace BC::Storage
 				s.count = inst.count;
 				s.excluded = Items::IsExcludedFromAutoStore(inst.object) || never.contains(Forms::ToRef(inst.object));
 				s.isProtected = Items::IsProtected(inst);
-				s.equippable = Items::IsEquippable(inst.object);
 				stacks.push_back(s);
 			}
 			const auto moves = Core::PlanStore(

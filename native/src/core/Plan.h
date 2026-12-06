@@ -15,9 +15,6 @@
 
 namespace BC::Core
 {
-	// Weapons, armour, ammo and torches
-	[[nodiscard]] bool IsEquippable(ItemKind a_kind) noexcept;
-
 	// One stack in a container; stacks sharing an object are copies of the same base form
 	struct Stack
 	{
@@ -29,8 +26,7 @@ namespace BC::Core
 	struct StoreStack : Stack
 	{
 		bool excluded{ false };     // gold, the chest item, non-playable or nameless
-		bool isProtected{ false };  // worn, a quest item, or a favourited weapon or armour
-		bool equippable{ false };
+		bool isProtected{ false };  // worn, a quest item, or favourited
 	};
 
 	struct Move

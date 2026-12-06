@@ -32,9 +32,8 @@ namespace BC::Items
 
 	[[nodiscard]] std::span<const std::uint32_t> KeywordsOf(RE::TESBoundObject* a_object);
 
-	// Quest items, worn items and favourited weapons or armour, which auto-store never touches
+	// Quest items, worn items and favourited items, which auto-store never touches
 	[[nodiscard]] bool IsProtected(const Instance& a_instance);
-	[[nodiscard]] bool IsEquippable(const RE::TESBoundObject* a_object);
 	// The chest item and hidden or nameless forms such as script tokens
 	[[nodiscard]] bool IsExcludedFromAutoStore(RE::TESBoundObject* a_object);
 

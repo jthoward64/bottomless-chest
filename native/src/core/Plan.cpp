@@ -10,29 +10,16 @@
 
 namespace BC::Core
 {
-	bool IsEquippable(ItemKind a_kind) noexcept
-	{
-		switch (a_kind) {
-		case ItemKind::kWeapon:
-		case ItemKind::kArmor:
-		case ItemKind::kAmmo:
-		case ItemKind::kLight:
-			return true;
-		default:
-			return false;
-		}
-	}
-
 	std::vector<Move> PlanStore(std::span<const StoreStack> a_stacks, bool a_quick,
 		const std::function<std::int32_t(std::uint32_t)>& a_keepOf,
 		const std::function<RouteResult(std::size_t)>&    a_route)
 	{
-		// a null-list removal may pick any copy, so an equippable item with a protected copy keeps all of them
+		// a null-list removal may pick any copy, so an item with a protected copy keeps all of them
 		std::unordered_set<std::uint32_t>        guarded;
 		std::map<std::uint32_t, std::int32_t>    totals;
 		for (const auto& s : a_stacks) {
 			totals[s.object] += s.count;
-			if (s.isProtected && s.equippable) {
+			if (s.isProtected) {
 				guarded.insert(s.object);
 			}
 		}
