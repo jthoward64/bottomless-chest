@@ -1646,8 +1646,21 @@ describe("settings tab", () => {
 		assert.deepEqual(page.last(), { op: "resortAll" });
 	});
 
+	test("reload settings file and return everything sit behind show advanced", () => {
+		const page = settings();
+		assert.equal(byText(page.app, S("reloadIniButton"), "button").length, 0);
+		assert.equal(byText(page.app, S("returnButton"), "button").length, 0);
+		click(one(page.app, S("advancedShow"), "button"));
+		click(one(page.app, S("reloadIniButton"), "button"));
+		assert.deepEqual(page.last(), { op: "reloadIni" });
+		assert.equal(byText(page.app, S("returnButton"), "button").length, 1);
+		click(one(page.app, S("advancedHide"), "button"));
+		assert.equal(byText(page.app, S("reloadIniButton"), "button").length, 0);
+	});
+
 	test("return everything asks in a dialog and can be cancelled", () => {
 		const page = settings();
+		click(one(page.app, S("advancedShow"), "button"));
 		click(one(page.app, S("returnButton"), "button"));
 		assert.equal(byText(dialog(page), S("returnTitle"), "div").length, 1);
 		click(one(dialog(page), S("cancel"), "button"));

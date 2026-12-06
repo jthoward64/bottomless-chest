@@ -19,6 +19,7 @@ const ui = {
 	movePick: null,  // the id of the category being moved with Move to
 	menu: null,  // { x, y, minWidth, items, active } while a right-click menu or a dropdown's list is open
 	advancedOpen: false,
+	settingsAdvanced: false,
 	scrollTo: null,  // a node id to bring into view after the next render
 	query: "",
 	results: [],
@@ -1699,6 +1700,17 @@ function renderSettings(main) {
 	col.appendChild(h("div", { class: "help" }, t("resortHelp")));
 	col.appendChild(h("div", { class: "toolbar" },
 		h("button", { class: "btn small", onclick: () => confirmDialog(t("resortTitle"), t("resortHelp"), t("resortConfirm"), () => send("resortAll")) }, t("resortButton"))));
+
+	col.appendChild(h("div", { class: "toolbar" },
+		h("button", { class: "btn small", onclick: () => { ui.settingsAdvanced = !ui.settingsAdvanced; render(); } },
+			ui.settingsAdvanced ? t("advancedHide") : t("advancedShow"))));
+	if (!ui.settingsAdvanced) {
+		return;
+	}
+	col.appendChild(h("div", { class: "section-title" }, t("settingReloadIni")));
+	col.appendChild(h("div", { class: "help" }, t("reloadIniHelp")));
+	col.appendChild(h("div", { class: "toolbar" },
+		h("button", { class: "btn small", onclick: () => send("reloadIni") }, t("reloadIniButton"))));
 	col.appendChild(h("div", { class: "section-title" }, t("settingReturn")));
 	col.appendChild(h("div", { class: "help" }, t("returnHelp")));
 	col.appendChild(h("div", { class: "toolbar" },

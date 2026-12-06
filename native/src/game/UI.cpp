@@ -588,6 +588,11 @@ namespace BC::UI
 				state.chestModel = a_req.value("id", "");
 				Chest::ApplyModel();
 				SendState(Refresh::kSettings);
+			} else if (op == "reloadIni") {
+				Settings::Load();
+				Chest::ApplyModel();
+				Toast(Library::Str("notifyIniReloaded"));
+				SendState(Refresh::kSettings);
 			} else if (op == "setDirty") {
 				draftDirty = a_req.value("on", false);
 			} else if (op == "setEditorOpen") {
