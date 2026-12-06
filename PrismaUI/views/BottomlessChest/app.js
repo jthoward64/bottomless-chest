@@ -43,6 +43,7 @@ const ui = {
 const FORM_TYPES = ["Weapon", "Armor", "Ammo", "Potion", "Ingredient", "Book", "Scroll", "SoulGem", "MiscItem", "Key", "Light"];
 const ARMOR_TYPES = ["Light", "Heavy", "Clothing"];
 const WEAPON_TYPES = ["Sword", "Dagger", "WarAxe", "Mace", "Greatsword", "Battleaxe", "Bow", "Crossbow", "Staff", "HandToHand"];
+const CRAFTING_HELP = ["craftingHelpCell", "craftingHelpLocation", "craftingHelpAnywhere"];  // by iCraftingReach
 const ALCH_TYPES = ["Potion", "Poison", "Food", "Drink"];
 const BOOK_TYPES = ["Book", "SpellTome", "SkillBook", "Note"];
 
@@ -1281,7 +1282,7 @@ function renderNodeEditor(detail, info) {
 	detail.appendChild(h("div", { class: "field" },
 		h("label", null, t("fieldCrafting")),
 		h("input", { type: "checkbox", checked: !!n.crafting, onchange: e => { n.crafting = e.target.checked; markDirty(); render(); } }),
-		h("span", { class: "help" }, t("craftingHelp"))));
+		h("span", { class: "help" }, t(CRAFTING_HELP[ui.data.craftingReach] || CRAFTING_HELP[1]))));
 	const craftNote = inheritedNote(n, "crafting");
 	if (craftNote) {
 		detail.appendChild(craftNote);

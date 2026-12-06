@@ -305,6 +305,7 @@ namespace BC::UI
 				{ "chestModels", ChestModelsJson() },
 				{ "chestModel", state.chestModel.empty() ? std::string(Chest::Models().front().id) : state.chestModel },
 				{ "chestModelFromIni", !Settings::ChestModelPath().empty() },
+				{ "craftingReach", static_cast<std::int32_t>(Settings::CraftingReach()) },
 				{ "confirmStore", state.confirmStore },
 				{ "neverStore", NamedForms(state.neverStore) },
 				{ "itemNames", ItemNames(state.tree) },

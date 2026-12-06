@@ -33,6 +33,7 @@ function uiKeys() {
 	page.g("ARMOR_TYPES").forEach(x => keys.add("armor" + x));
 	page.g("WEAPON_TYPES").forEach(x => keys.add("weapon" + x));
 	page.g("ALCH_TYPES").forEach(x => keys.add("alch" + x));
+	page.g("CRAFTING_HELP").forEach(x => keys.add(x));
 	page.g("BOOK_TYPES").forEach(x => keys.add("book" + x));
 	["any", "yes", "no"].forEach(x => keys.add("tri" + x));
 	["ask", "always", "never"].forEach(x => keys.add("sortPrompt_" + x));

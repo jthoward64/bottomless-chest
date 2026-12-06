@@ -1192,6 +1192,14 @@ describe("categories tab: the rule editor", () => {
 		assert.equal(draftNode(page, "food").crafting, true);
 	});
 
+	test("the crafting help follows the settings file's reach, the same cell or location by default", () => {
+		const keys = ["craftingHelpCell", "craftingHelpLocation", "craftingHelpAnywhere"];
+		for (const [reach, shown] of [[0, 0], [1, 1], [2, 2], [undefined, 1]]) {
+			const page = editing("Food", { craftingReach: reach });
+			assert.deepEqual(keys.map(k => byText(page.app, S(k), "span").length), keys.map((_, i) => (i === shown ? 1 : 0)), `reach ${reach}`);
+		}
+	});
+
 	test("item type checkboxes add and remove types; the empty list is removed", () => {
 		const page = editing("Food");
 		const box = label => one(field(page.app, S("fieldFormType")), S(label), "label").children.find(c => c.tagName === "INPUT");
