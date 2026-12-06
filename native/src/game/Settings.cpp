@@ -10,7 +10,7 @@ namespace BC::Settings
 {
 	namespace
 	{
-		REX::TIniSetting<std::int32_t> maxChests{ "Chest", "iMaxChests", 1 };
+		REX::TIniSetting<std::int32_t> maxChests{ "Chest", "iMaxChests", 0 };
 		REX::TIniSetting<bool>         spellOpensFullWindow{ "Chest", "bSpellOpensFullWindow", false };
 		REX::TIniSetting<bool>         combatLock{ "Balance", "bCombatLock", true };
 		REX::TIniSetting<std::int32_t> placement{ "Balance", "iPlacement", 0 };
